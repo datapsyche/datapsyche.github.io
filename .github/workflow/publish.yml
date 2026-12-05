@@ -1,21 +1,16 @@
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch:
 
-name: Quarto Publish
+name: Quarto Publish to gh-pages
 
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -36,14 +31,9 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           pip install jupyter matplotlib pandas
 
-      - name: Render Quarto Project
-        run: quarto render
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Render and publish to gh-pages
+        uses: quarto-dev/quarto-actions/publish@v2
         with:
-          path: _site
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

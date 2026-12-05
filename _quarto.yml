@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "My Data & Code Blog"
+  site-url: "https://datapsyche.github.io/fastpages/"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/datapsyche/fastpages
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    code-fold: true
+    code-tools: true
+
+execute:
+  freeze: auto

@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: A minimal example of using markdown with fastpages.
 categories: [markdown]
 title: An Example Markdown Post
+date: 2020-01-14
 ---
 
 # Example Markdown Post
@@ -40,15 +40,19 @@ And a numbered list:
 
 > This is a quotation
 
-{% include alert.html text="You can include alert boxes" %}
+::: {.callout-warning}
+You can include alert boxes
+:::
 
 ...and...
 
-{% include info.html text="You can include info boxes" %}
+::: {.callout-note}
+You can include info boxes
+:::
 
 ## Images
 
-![]({{ site.baseurl }}/images/logo.png "fast.ai's logo")
+![](../../images/logo.png "fast.ai's logo")
 
 ## Code
 
@@ -93,7 +97,7 @@ key: value
 
 ## Tweetcards
 
-{% twitter https://twitter.com/jakevdp/status/1204765621767901185?s=20 %}
+[View tweet](https://twitter.com/jakevdp/status/1204765621767901185?s=20)
 
 
 ## Footnotes
@@ -101,5 +105,4 @@ key: value
 
 
 [^1]: This is the footnote.
-[^1]: This is the footnote edited
 

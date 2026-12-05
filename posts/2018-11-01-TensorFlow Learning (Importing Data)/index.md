@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: TensorFlow-3
 categories: [markdown]
 title: TensorFlow-3
+date: 2018-11-01
 ---
 
 # Tensorflow -6

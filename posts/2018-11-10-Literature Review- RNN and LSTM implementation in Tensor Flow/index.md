@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Implementing RNN / LSTM in Tensorflow
 categories: [markdown]
 title: Implementing RNN / LSTM in Tensorflow
+date: 2018-11-10
 ---
 
 # Implementing RNN / LSTM in Tensorflow

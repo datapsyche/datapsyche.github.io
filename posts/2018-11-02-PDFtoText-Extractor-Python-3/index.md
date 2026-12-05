@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Loading PDF Data to Python
 categories: [markdown]
 title: Loading PDF Data to Python
+date: 2018-11-02
 ---
 
 # Tensorflow -5

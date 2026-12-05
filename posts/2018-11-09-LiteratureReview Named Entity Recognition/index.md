@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: NER using Neural Networks
 categories: [markdown]
 title: NER using Neural Networks
+date: 2018-11-09
 ---
 
 # Literature Review of Named Entity Recognition using Neural Networks 

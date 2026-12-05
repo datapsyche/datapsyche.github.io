@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Introduction to Siamese Networks.
 categories: [markdown]
 title: Introduction to Siamese Networks
+date: 2019-01-10
 ---
 
 # Siamese Recurrent Architectures for Learning Sentence Similarity

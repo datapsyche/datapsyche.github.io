@@ -5,11 +5,19 @@ project:
 website:
   title: "My Data & Code Blog"
   site-url: "https://datapsyche.github.io/fastpages/"
+  repo-url: "https://github.com/datapsyche/fastpages"
   navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
     right:
-      - about.qmd
       - icon: github
         href: https://github.com/datapsyche/fastpages
+  page-footer:
+    left: "&copy; 2026 My Data & Code Blog"
+    right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
@@ -18,6 +26,7 @@ format:
       dark: darkly
     toc: true
     code-fold: true
+    code-copy: true
     code-tools: true
 
 execute:

@@ -1,0 +1,8 @@
+---
+title: "About Me"
+---
+
+This is where you can put the contents of your *About* page.
+
+This website is built with [Quarto](https://quarto.org), a publishing system for
+scientific and technical content.

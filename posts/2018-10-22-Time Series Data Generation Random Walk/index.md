@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: TimeSeries - Random Walk
 categories: [markdown]
 title: TimeSeries - Random Walk
+date: 2018-10-22
 ---
 
 # Time Series - Random Walk
@@ -38,7 +38,7 @@ pyplot.plot(random_walk)
 pyplot.show()
 ```
 
-![output](/home/jithin/github/datapsyche.github.io/public/RandomWalk.png)
+![output](../../RandomWalk.png)
 
 So this looks a time series data, and generated randomly using random walk methodology. This could be used to comeup with a random dataset which would actualy resembles a realworld random process (like stock market). 
 

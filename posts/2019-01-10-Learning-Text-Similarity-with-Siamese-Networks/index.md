@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Learning Text Similarity with Siamese Recurrent Networks.
 categories: [markdown]
 title: Learning Text Similarity with Siamese Recurrent Networks
+date: 2019-01-10
 ---
 
 # Learning Text Similarity with Siamese Recurrent Networks

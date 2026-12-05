@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Recommender System-2
 categories: [markdown]
 title: Recommender System -2
+date: 2018-10-24
 ---
 
 # Recommender System

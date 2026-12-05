@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Introduction to Javascript.
 categories: [markdown]
 title: Introduction to Eloquent Javascript
+date: 2019-03-06
 ---
 
 # Eloquent Javascript

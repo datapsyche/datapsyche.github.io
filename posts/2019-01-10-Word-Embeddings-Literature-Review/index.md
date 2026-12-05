@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Word Embedding Literature Review.
 categories: [markdown]
 title: Word Embedding Literature Review
+date: 2019-01-10
 ---
 
 # Word Embeddings - Literature Review

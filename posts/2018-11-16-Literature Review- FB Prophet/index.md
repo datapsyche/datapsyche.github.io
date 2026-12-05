@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Facebook Prophet Library
 categories: [markdown]
 title: Facebook Prophet Library
+date: 2018-11-16
 ---
 
 # Literature Review of Facebook Prophet Library for Time series Analysis

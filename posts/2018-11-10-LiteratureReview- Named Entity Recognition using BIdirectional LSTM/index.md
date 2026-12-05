@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: NER with Bidirectional LSTM and CNN
 categories: [markdown]
 title: NER with Bidirectional LSTM and CNN
+date: 2018-11-10
 ---
 
 # Named Entity Recognition with Bidirectional LSTM-CNNs by Jason P.C. Chiu and Eric Nichols.

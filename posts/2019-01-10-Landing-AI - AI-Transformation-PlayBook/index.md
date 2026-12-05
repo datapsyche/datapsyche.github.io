@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Landing AI - AI transformation Playbook.
 categories: [markdown]
 title: Landing AI - AI transformation Playbook
+date: 2019-01-10
 ---
 
 # Landing AI -AI transformation PlayBook - Quick Study

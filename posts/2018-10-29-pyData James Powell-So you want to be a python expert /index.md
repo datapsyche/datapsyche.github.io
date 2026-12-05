@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: pydata james powell
 categories: [markdown]
 title: pydata james powell
+date: 2018-10-29
 ---
 
 # Python Expert

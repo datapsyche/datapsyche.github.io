@@ -1,16 +1,16 @@
 ---
 toc: true
-layout: post
 description: Data Mining Map by Saed Sayad.
 categories: [markdown]
 title: Data Mining Map by Saed Sayad
+date: 2019-01-11
 ---
 
 # Data Mining Map by Saeed Sayad
 
 **Data Science** can be broadly divided into two approaches *explaining the past*  or *predicting the future* by means of data analysis. Data Science is a multi disciplinary field that combines statistics, machine learning, artificial intelligence and database technology.
 
-![](/home/jithin/github/datapsyche.github.io/img/2019-11-11-datascienceMap.png)
+![](../../img/2019-11-11-datascienceMap.png)
 
 Business have accumulated data over the years and with the help of data science we are able extract valuable knowledge from this data. Lets understand how each field in above diagram contribute to Data Science.
 
@@ -37,7 +37,7 @@ For explaining the past we need to do Data Exploration - It is all about describ
 
     **Pie Chart** and **Bar Chart** are commonly used for visual analysis.
 
-    ![](/home/jithin/github/datapsyche.github.io/img/Univariate.png)
+    ![](../../img/Univariate.png)
 
   * **Numerical Variables** - takes any value within a finite  or infinite interval eg:- *height, weight, temperature, blood glucose*. There are two types of numerical variables, intervals and ratio. 
 
@@ -51,15 +51,15 @@ For explaining the past we need to do Data Exploration - It is all about describ
     | Count                    | Histogram     | *N*                                                          | Number of observations                                       |
     | Minimum                  | Box Plot      | *Min*                                                        | smallest value among the observations                        |
     | Maximum                  | Box Plot      | *Max*                                                        | largest value among the observations                         |
-    | Mean                     | Box Plot      | ![](/home/jithin/github/datapsyche.github.io/img/mean.png)   | Sum of values / count                                        |
-    | Median                   | Box Plot      | ![](/home/jithin/github/datapsyche.github.io/img/Median.png) | Middle value below and above lies equal number of values     |
+    | Mean                     | Box Plot      | ![](../../img/mean.png)   | Sum of values / count                                        |
+    | Median                   | Box Plot      | ![](../../img/Median.png) | Middle value below and above lies equal number of values     |
     | Mode                     | Histogram     |                                                              | Most frequent value in observation set                       |
     | Quantile                 | Box Plot      | *Q~k~*                                                       | Cut points that divides observations into multiple groups with equal number of values |
     | Range                    | Box plot      | *Max - Min*                                                  | Difference between Maximum and minimum                       |
-    | Variance                 | Histogram     | ![](/home/jithin/github/datapsyche.github.io/img/Variance.png) | Measure of Data Dispersion                                   |
-    | Standard Deviation       | Histogram     | ![](/home/jithin/github/datapsyche.github.io/img/StDev.png)  | Square root of Variance                                      |
-    | Coefficient Of Deviation | Histogram     | ![](/home/jithin/github/datapsyche.github.io/img/CV.png)     | Measure of Data Dispersion divided by Mean                   |
-    | Skewness                 | Histogram     | ![](/home/jithin/github/datapsyche.github.io/img/Skewness.png) | Measure of symmetry or asymmetry of data                     |
+    | Variance                 | Histogram     | ![](../../img/Variance.png) | Measure of Data Dispersion                                   |
+    | Standard Deviation       | Histogram     | ![](../../img/StDev.png)  | Square root of Variance                                      |
+    | Coefficient Of Deviation | Histogram     | ![](../../img/CV.png)     | Measure of Data Dispersion divided by Mean                   |
+    | Skewness                 | Histogram     | ![](../../img/Skewness.png) | Measure of symmetry or asymmetry of data                     |
     | Kurtosis                 | Histogram     |                                                              | Measure of whether the data are peaked or flat relative to a normal distribution |
 
 * **Bivariate Analysis** - Simultaneous analysis of 2 Variables. Explores the concept of relationship between 2 variables. There are 3 types of bivariate analysis

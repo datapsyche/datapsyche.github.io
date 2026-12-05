@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: TensorFlow Basics
 categories: [markdown]
 title: TensorFlow Basics
+date: 2018-11-02
 ---
 
 # Tensorflow -4

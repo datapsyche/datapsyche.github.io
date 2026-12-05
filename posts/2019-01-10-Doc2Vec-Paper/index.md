@@ -1,9 +1,9 @@
 ---
 toc: true
-layout: post
 description: Doc2Vec Summary.
 categories: [markdown]
 title: Doc2Vec Summary
+date: 2019-01-10
 ---
 
 # Distributed Representations of Sentences and Documents

@@ -1,0 +1,16 @@
+---
+title: "My Data & Code Blog"
+toc: false
+page-layout: full
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  date-format: "MMM d, yyyy"
+---
+
+Welcome! Thank you for checking out this blog. My intention here is to explain
+everything I try to learn.

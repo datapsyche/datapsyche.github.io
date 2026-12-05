@@ -1,0 +1,34 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/11-04-20-jithin_test/index.html",
+      "/posts/2020-02-20-test/index.html",
+      "/posts/2020-01-14-test-markdown-post/index.html",
+      "/posts/2019-03-06-Javascript Refresher/index.html",
+      "/posts/2019-01-11-Machine-Learning-Refresher/index.html",
+      "/posts/2019-01-10-Matching-Resumes-to-Job- Via-Deep-Siamese-Networks/index.html",
+      "/posts/2019-01-10-Siamese-Recurrent-Architectures-for-Learning-Sentence-Similarity/index.html",
+      "/posts/2019-01-10-Landing-AI - AI-Transformation-PlayBook/index.html",
+      "/posts/2019-01-10-Doc2Vec-Paper/index.html",
+      "/posts/2019-01-10-Word-Embeddings-Literature-Review/index.html",
+      "/posts/2019-01-10-Learning-Text-Similarity-with-Siamese-Networks/index.html",
+      "/posts/2018-11-16-Literature Review- FB Prophet/index.html",
+      "/posts/2018-11-15-TensorFlow Basics (Github tutorial Ayemeric-2)/index.html",
+      "/posts/2018-11-10-LiteratureReview- Named Entity Recognition using BIdirectional LSTM/index.html",
+      "/posts/2018-11-10-Literature Review- RNN and LSTM implementation in Tensor Flow/index.html",
+      "/posts/2018-11-09-LiteratureReview Named Entity Recognition/index.html",
+      "/posts/2018-11-09-TensorFlow Basics (Github tutorials by Aymeric)/index.html",
+      "/posts/2018-11-09-TensorFlow Basics/index.html",
+      "/posts/2018-11-02-TensorFlow-Learning-Estimators/index.html",
+      "/posts/2018-11-02-PDFtoText-Extractor-Python-3/index.html",
+      "/posts/2018-11-01-TensorFlow Learning (Importing Data)/index.html",
+      "/posts/2018-10-31-TensorFlow Learning (tf-EagerExecution)/index.html",
+      "/posts/2018-10-31-TensorFlow Learning (tf.keras)/index.html",
+      "/posts/2018-10-29-pyData James Powell-So you want to be a python expert /index.html",
+      "/posts/2018-10-28-pyData Stephan Elston- Data Visualization and Exploration - Summary/index.html",
+      "/posts/2018-10-24-Literature-Review-Recommender-System/index.html",
+      "/posts/2018-10-22-Time Series Data Generation Random Walk/index.html"
+    ]
+  }
+]

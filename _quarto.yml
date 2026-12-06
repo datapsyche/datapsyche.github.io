@@ -9,10 +9,12 @@ website:
   repo-url: "https://github.com/datapsyche/fastpages"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
       - href: about.qmd
         text: About
+      - href: projects.qmd
+        text: Projects
+      - href: index.qmd
+        text: Blog
     right:
       - icon: github
         href: https://github.com/datapsyche/fastpages

@@ -1,9 +1,9 @@
 # Blogging v3 with Quarto
 
-Personal engineering blog by **Jithin Jaya Kumar** covering Python backend development, fintech systems, and applied AI. Built with [Quarto](https://quarto.org) and deployed to GitHub Pages.
+Personal engineering blog by **Jithin J Kumar** covering Python backend development, fintech systems, and applied AI. Built with [Quarto](https://quarto.org) and deployed to GitHub Pages.
 
-- **Live site:** https://datapsyche.github.io/fastpages/
-- **Repository:** https://github.com/datapsyche/fastpages
+- **Live site:** https://datapsyche.github.io/blogv3/
+- **Repository:** https://github.com/datapsyche/blogv3
 
 ## Repository Structure
 

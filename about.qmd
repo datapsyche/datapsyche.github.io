@@ -1,8 +1,16 @@
 ---
-title: "About Me"
+title: "Jithin Jaya Kumar"
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jithinjkumar-19901210
+    - icon: github
+      text: GitHub
+      href: https://github.com/datapsyche
 ---
 
-This is where you can put the contents of your *About* page.
+Python backend software engineer with 10 years of experience building fintech platforms across product development companies. Focused on solving real-world engineering problems and actively exploring practical AI workflows.
 
-This website is built with [Quarto](https://quarto.org), a publishing system for
-scientific and technical content.
+Outside of work: husband, father, Malayali from Kerala, and an expat living in Kuala Lumpur, Malaysia. Lifelong Arsenal fan.

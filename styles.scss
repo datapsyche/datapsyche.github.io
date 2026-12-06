@@ -1,27 +1,31 @@
-/*-- scss:defaults --*/
-
-$body-bg: #ffffff;
-$body-color: #2c3e50;
-
-$primary: #c0392b;
-$secondary: #7f8c8d;
-$link-color: #c0392b;
-$link-hover-color: #922b21;
-
-$navbar-bg: #ffffff;
-$navbar-fg: #2c3e50;
-$navbar-hl: #c0392b;
-
-$code-block-bg: #f8f9fa;
-
 /*-- scss:rules --*/
 
-.navbar {
+// Crisp white title banner with dark text and red bottom border
+.quarto-title-banner {
+  background-color: #ffffff;
+  color: #2c3e50;
   border-bottom: 2px solid #c0392b;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
 }
 
-.sidebar nav[role="doc-toc"] ul > li > a.active,
-.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
-  border-left: 2px solid #c0392b;
+.quarto-title-banner .title {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.quarto-title-banner .subtitle {
+  color: #7f8c8d;
+}
+
+// Style category pills in white and red
+.quarto-category {
+  border: 1px solid #c0392b;
   color: #c0392b !important;
+  background-color: #ffffff;
+}
+
+.quarto-category:hover {
+  background-color: #c0392b;
+  color: #ffffff !important;
 }

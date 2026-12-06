@@ -3,7 +3,9 @@ project:
   output-dir: _site
 
 website:
-  title: "My Data & Code Blog"
+  title: "Blogging v3 with Quarto"
+  description: "journaling what i consume online so that i don't feel like a total idiot who wastes time on the internet"
+  author: "jithinjkumar"
   site-url: "https://datapsyche.github.io/fastpages/"
   repo-url: "https://github.com/datapsyche/fastpages"
   navbar:

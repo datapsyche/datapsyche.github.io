@@ -1,1 +1,1 @@
-Sitemap: https://datapsyche.github.io/fastpages/sitemap.xml
+Sitemap: https://datapsyche.github.io/blogv3/sitemap.xml

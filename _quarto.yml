@@ -7,6 +7,8 @@ website:
   site-url: "https://datapsyche.github.io/fastpages/"
   repo-url: "https://github.com/datapsyche/fastpages"
   navbar:
+    background: light
+    foreground: dark
     left:
       - href: index.qmd
         text: Home
@@ -22,9 +24,10 @@ website:
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
+      - flatly
+      - styles.scss
     toc: true
+    toc-location: right
     code-fold: true
     code-copy: true
     code-tools: true

@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+
+$body-bg: #ffffff;
+$body-color: #2c3e50;
+
+$primary: #c0392b;
+$secondary: #7f8c8d;
+$link-color: #c0392b;
+$link-hover-color: #922b21;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #2c3e50;
+$navbar-hl: #c0392b;
+
+$code-block-bg: #f8f9fa;
+
+/*-- scss:rules --*/
+
+.navbar {
+  border-bottom: 2px solid #c0392b;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
+  border-left: 2px solid #c0392b;
+  color: #c0392b !important;
+}

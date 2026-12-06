@@ -5,7 +5,7 @@ project:
 website:
   title: "Blog v3 with Quarto"
   description: "journaling what i consume online so that i don't feel like a total idiot who wastes time on the internet"
-  site-url: "https://datapsyche.github.io/"
+  site-url: "https://datapsyche.github.io"
   repo-url: "https://github.com/datapsyche/datapsyche.github.io"
   navbar:
     left:

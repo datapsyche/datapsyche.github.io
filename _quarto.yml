@@ -3,10 +3,10 @@ project:
   output-dir: _site
 
 website:
-  title: "Blogging v3 with Quarto"
+  title: "Blog v3 with Quarto"
   description: "journaling what i consume online so that i don't feel like a total idiot who wastes time on the internet"
-  site-url: "https://datapsyche.github.io/fastpages/"
-  repo-url: "https://github.com/datapsyche/fastpages"
+  site-url: "https://datapsyche.github.io/blogv3/"
+  repo-url: "https://github.com/datapsyche/blogv3"
   navbar:
     left:
       - href: about.qmd
@@ -17,7 +17,7 @@ website:
         text: Blog
     right:
       - icon: github
-        href: https://github.com/datapsyche/fastpages
+        href: https://github.com/datapsyche/blogv3
   page-footer:
     left: "&copy; 2026 Blogging v3 with Quarto"
     right: "Built with [Quarto](https://quarto.org)"
